@@ -1,0 +1,22 @@
+[
+  { "wrong": "recieve", "correct": "receive" },
+  { "wrong": "definately", "correct": "definitely" },
+  { "wrong": "seperate", "correct": "separate" },
+  { "wrong": "enviroment", "correct": "environment" },
+  { "wrong": "acommodate", "correct": "accommodate" },
+  { "wrong": "occured", "correct": "occurred" },
+  { "wrong": "begining", "correct": "beginning" },
+  { "wrong": "reccommend", "correct": "recommend" },
+  { "wrong": "neccessary", "correct": "necessary" },
+  { "wrong": "existance", "correct": "existence" },
+  { "wrong": "maintainance", "correct": "maintenance" },
+  { "wrong": "priviledge", "correct": "privilege" },
+  { "wrong": "liason", "correct": "liaison" },
+  { "wrong": "occurence", "correct": "occurrence" },
+  { "wrong": "embarass", "correct": "embarrass" },
+  { "wrong": "succesful", "correct": "successful" },
+  { "wrong": "buisness", "correct": "business" },
+  { "wrong": "independant", "correct": "independent" },
+  { "wrong": "rythm", "correct": "rhythm" },
+  { "wrong": "fourty", "correct": "forty" }
+]

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧠 SpellMate – Improve Your English Spelling</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-gradient"></div>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo-section">
+                <div class="brain-icon">🧠</div>
+                <div class="title-section">
+                    <h1 class="main-title">SpellMate</h1>
+                    <p class="subtitle">Improve Your English Spelling</p>
+                </div>
+            </div>
+            <div class="score-badge">
+                <span class="score-text">Score: <span id="score">0</span></span>
+                <span class="accuracy-text">Accuracy: <span id="accuracy">0%</span></span>
+            </div>
+        </header>
+
+        <!-- Main Game Card -->
+        <main class="game-card">
+            <div class="progress-section">
+                <div class="progress-info">
+                    <span class="current-word">Word <span id="current-word-num">1</span> of <span id="total-words">20</span></span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+
+            <div class="word-section">
+                <div class="word-display">
+                    <span class="wrong-word-label">Misspelled word:</span>
+                    <span class="wrong-word" id="wrong-word">recieve</span>
+                </div>
+
+                <div class="pronunciation-section">
+                    <button class="listen-btn" id="listen-btn" title="Listen to pronunciation">
+                        🔊
+                        <span>Listen</span>
+                    </button>
+                    <button class="replay-btn" id="replay-btn" title="Replay pronunciation">
+                        🔁
+                        <span>Replay</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="input-section">
+                <div class="input-group">
+                    <label for="user-input" class="input-label">Type the correct spelling:</label>
+                    <input type="text" id="user-input" class="user-input" placeholder="Enter correct spelling..." autocomplete="off">
+                    <button class="check-btn" id="check-btn">
+                        ✅ Check Answer
+                    </button>
+                </div>
+            </div>
+
+            <div class="feedback-section" id="feedback-section">
+                <!-- Feedback will be displayed here -->
+            </div>
+
+            <div class="next-section" id="next-section">
+                <button class="next-btn" id="next-btn">
+                    Next Word →
+                </button>
+            </div>
+        </main>
+
+        <!-- Motivational Quote -->
+        <div class="quote-card">
+            <blockquote class="motivational-quote">
+                "The beautiful thing about learning is that no one can take it away from you."
+            </blockquote>
+            <cite class="quote-author">— B.B. King</cite>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p class="footer-text">
+                Made with ❤️ for English learners everywhere |
+                <span class="encouragement">Practice makes perfect!</span>
+            </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
